@@ -159,6 +159,10 @@ if (isset($_POST['email']) && isset($_POST['senha'])) {
       <input type="password" name="senha" class="form-control mb-3" placeholder="Senha" required>
       <button type="submit" class="btn btn-primary w-100">Entrar</button>
     </form>
+    
+    <div class="text-center mt-3">
+  <a href="login_suporte.php">Logar como Suporte</a>
+</div>
 
     <?php if ($_SESSION['tentativas'] >= 2) { ?>
       <div class="text-center mt-3">
